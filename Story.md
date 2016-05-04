@@ -1,0 +1,1 @@
+Discover in the mind of a mad painter and the secret of his madness, as your Victorian villa a large and ever-changing place. Explore the visions, fears and terrors that encircle the painter and finish the masterpiece he has sought so long to create.
